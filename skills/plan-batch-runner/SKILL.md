@@ -67,8 +67,8 @@ if \[ "$RUNNER" = "claude" ]; then
   MODEL\_FAST="${MODEL\_FAST:-sonnet}"
   MODEL\_STRONG="${MODEL\_STRONG:-opus}"
 else
-  MODEL\_FAST="${MODEL\_FAST:-opencode/deepseek-v4.1-flash-1017}"
-  MODEL\_STRONG="${MODEL\_STRONG:-opencode/glm-5.3}"
+  MODEL_FAST="${MODEL_FAST:-opencode-go/deepseek-v4.1-flash}"
+  MODEL_STRONG="${MODEL_STRONG:-opencode-go/kimi-k3.1-pro}"
 fi
 
 run\_block() {
