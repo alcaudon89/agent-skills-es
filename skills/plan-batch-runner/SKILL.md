@@ -1,5 +1,4 @@
-\---
-
+---
 name: plan-batch-runner
 description: Fracciona un documento de diseño o plan técnico en bloques atómicos dentro de .plan-tmp/ y genera .plan-tmp/run.sh para ejecutarlos secuencialmente en sesiones aisladas (OpenCode o Claude Code) con verificación de tests y checkpoints de Git.
 ---
